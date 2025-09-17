@@ -1,0 +1,6 @@
+@Wirehouse2B_HostAddress = http://localhost:5278
+
+GET {{Wirehouse2B_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
